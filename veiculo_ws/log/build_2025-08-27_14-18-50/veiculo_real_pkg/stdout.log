@@ -1,0 +1,34 @@
+running egg_info
+writing ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/requires.txt
+writing top-level names to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/top_level.txt
+reading manifest file '../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying veiculo_real_pkg/mission_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+copying veiculo_real_pkg/main.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+copying veiculo_real_pkg/servos_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+copying veiculo_real_pkg/camera_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+running install
+running install_lib
+copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/mission_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/main.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/servos_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/camera_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/mission_node.py to mission_node.cpython-312.pyc
+byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/main.py to main.cpython-312.pyc
+byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/servos_node.py to servos_node.cpython-312.pyc
+byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/camera_node.py to camera_node.cpython-312.pyc
+running install_data
+running install_egg_info
+removing '/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg-0.0.0-py3.12.egg-info
+running install_scripts
+Installing camera_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+Installing encoder_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+Installing mission_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+Installing servos_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+writing list of installed files to '/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/install.log'

@@ -1,0 +1,5 @@
+[console_scripts]
+camera_node = veiculo_real_pkg.camera_node:main
+encoder_node = veiculo_real_pkg.encoder_node:main
+mission_node = veiculo_real_pkg.mission_node:main
+servos_node = veiculo_real_pkg.servos_node:main

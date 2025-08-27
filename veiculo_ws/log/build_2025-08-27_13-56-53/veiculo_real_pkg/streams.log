@@ -1,0 +1,52 @@
+[1.832s] Invoking command in '/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/src/veiculo_real_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/veiculo_real_pkg build --build-base /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build install --record /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/install.log --single-version-externally-managed install_data
+[2.325s] running egg_info
+[2.325s] creating ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info
+[2.359s] writing ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/PKG-INFO
+[2.359s] writing dependency_links to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/dependency_links.txt
+[2.360s] writing entry points to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/entry_points.txt
+[2.360s] writing requirements to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/requires.txt
+[2.360s] writing top-level names to ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/top_level.txt
+[2.360s] writing manifest file '../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/SOURCES.txt'
+[2.428s] reading manifest file '../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/SOURCES.txt'
+[2.429s] writing manifest file '../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info/SOURCES.txt'
+[2.430s] running build
+[2.430s] running build_py
+[2.430s] creating /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build
+[2.431s] creating /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib
+[2.431s] creating /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+[2.431s] copying veiculo_real_pkg/__init__.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+[2.431s] copying veiculo_real_pkg/mission_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+[2.432s] copying veiculo_real_pkg/main.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+[2.432s] copying veiculo_real_pkg/encoder_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+[2.432s] copying veiculo_real_pkg/servos_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+[2.432s] copying veiculo_real_pkg/camera_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg
+[2.432s] running install
+[2.442s] running install_lib
+[2.476s] creating /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+[2.477s] copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/__init__.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+[2.477s] copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/mission_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+[2.477s] copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/main.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+[2.477s] copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/encoder_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+[2.478s] copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/servos_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+[2.478s] copying /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build/lib/veiculo_real_pkg/camera_node.py -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg
+[2.479s] byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/__init__.py to __init__.cpython-312.pyc
+[2.479s] byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/mission_node.py to mission_node.cpython-312.pyc
+[2.481s] byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/main.py to main.cpython-312.pyc
+[2.483s] byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/encoder_node.py to encoder_node.cpython-312.pyc
+[2.484s] byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/servos_node.py to servos_node.cpython-312.pyc
+[2.485s] byte-compiling /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg/camera_node.py to camera_node.cpython-312.pyc
+[2.487s] running install_data
+[2.487s] creating /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/share/ament_index
+[2.488s] creating /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/share/ament_index/resource_index
+[2.488s] creating /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/share/ament_index/resource_index/packages
+[2.488s] copying resource/veiculo_real_pkg -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/share/ament_index/resource_index/packages
+[2.488s] copying package.xml -> /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/share/veiculo_real_pkg
+[2.489s] running install_egg_info
+[2.525s] Copying ../../build/veiculo_real_pkg/veiculo_real_pkg.egg-info to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages/veiculo_real_pkg-0.0.0-py3.12.egg-info
+[2.527s] running install_scripts
+[2.760s] Installing camera_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+[2.760s] Installing encoder_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+[2.760s] Installing mission_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+[2.761s] Installing servos_node script to /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/veiculo_real_pkg
+[2.761s] writing list of installed files to '/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/install.log'
+[2.808s] Invoked command in '/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/src/veiculo_real_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/install/veiculo_real_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/veiculo_real_pkg build --build-base /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/build install --record /home/marcella-almeida-santos/fundamentos_veiculos_autonomos/veiculo_ws/build/veiculo_real_pkg/install.log --single-version-externally-managed install_data
